@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+ipch/
+*.aps
+*.ncb
+*.sdf
+
+# Build outputs
+bin/
+obj/
+build/
+out/
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.exe
+# (prebuilt GLFW libraries in external/ are intentionally tracked)
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# Screenshots taken with F12
+screenshot_*.png
+
+# OS
+.DS_Store
+Thumbs.db
