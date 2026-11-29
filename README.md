@@ -97,41 +97,11 @@ The list of commands is also printed in the console at start-up (press **H** to 
 
 ## Building and running
 
-**Requirements:** Windows, **Visual Studio 2022** with the *Desktop development with C++* workload, and a GPU that supports **OpenGL 4.1**.
-All dependencies are included in [`external/`](external), so nothing needs to be installed.
+Requires Windows, Visual Studio 2022 (*Desktop development with C++*) and a GPU with OpenGL 4.1. All dependencies are included.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/arianaDaboc/windmill-village-opengl.git
-   ```
-2. Open **`GPScene.sln`** in Visual Studio 2022.
-3. Select the **`x64`** platform and the **`Release`** configuration.
-4. Press **F5** (or *Ctrl+F5*).
-
-A post-build step copies the shaders and `glfw3.dll` next to the executable, so `bin/Release/GPScene.exe` can also be started directly.
-
-<details>
-<summary><b>Visual Studio 2019</b></summary>
-
-Right-click the project → *Retarget Projects* (toolset v142), then change the library folder
-`external\glfw\lib-vc2022` to `external\glfw\lib-vc2019` in *Project Properties → Linker → General → Additional Library Directories*.
-</details>
-
-<details>
-<summary><b>Command-line options</b> (optional, used for screenshots)</summary>
-
-```
-GPScene.exe [--preset 0|1|2] [--norain] [--mode 0|1|2] [--flat] [--flashlight] [--tour]
-            [--time t] [--cam x y z yaw pitch] [--size w h] [--screenshot out.png --frames N]
-```
-</details>
-
-<details>
-<summary><b>Optional photo textures</b></summary>
-
-Put `brick.png`, `grass.png`, `roof.png`, `wood.png`, `bark.png`, `leaves.png`, `plaster.png`, `metal.png`,
-`cloth.png`, `dirt.png`, `rock.png` or `cobble.png` in `GPScene/textures/` to replace the procedural colour maps.
-</details>
+1. Clone the repository and open `GPScene.sln`.
+2. Select **x64** and **Release**.
+3. Press **F5**.
 
 ---
 
@@ -158,13 +128,6 @@ Put `brick.png`, `grass.png`, `roof.png`, `wood.png`, `bark.png`, `leaves.png`, 
 ├── docs/                       project documentation (PDF, DOCX)
 └── media/                      demo video and screenshots
 ```
-
----
-
-## Documentation
-
-The full documentation (scenario, algorithms and the reasons behind each choice, data structures, class hierarchy, user manual, references) is in
-[`docs/Documentation.pdf`](docs/Documentation.pdf).
 
 ---
 
