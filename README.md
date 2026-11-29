@@ -5,8 +5,6 @@ It shows a small countryside village built around an old windmill, at dusk, duri
 
 Every mesh and every texture in the scene is **generated procedurally in code**, so the project uses no external models or images.
 
-> Graphics Processing university project, 2026. Author: **Daboc Ariana-Daria** (group 30433)
-
 ## Demo
 
 https://github.com/user-attachments/assets/13d0e85b-11bd-4bba-8dfd-02d1e82c6a41
