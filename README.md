@@ -95,16 +95,6 @@ The list of commands is also printed in the console at start-up (press **H** to 
 
 ---
 
-## Building and running
-
-Requires Windows, Visual Studio 2022 (*Desktop development with C++*) and a GPU with OpenGL 4.1. All dependencies are included.
-
-1. Clone the repository and open `GPScene.sln`.
-2. Select **x64** and **Release**.
-3. Press **F5**.
-
----
-
 ## Project structure
 
 ```
